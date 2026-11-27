@@ -1,0 +1,6 @@
+chromadb>=1.0.15,<2
+sentence-transformers>=3.4,<6
+openai>=1.66,<3
+python-dotenv>=1.0,<2
+pypdf>=5,<7
+streamlit>=1.42,<2
